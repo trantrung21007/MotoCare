@@ -4,39 +4,47 @@
   "unit": "VND/lít",
   "source": "Petrolimex",
   "sourceUrl": "https://www.petrolimex.com.vn/",
-  "effectiveText": "08:00 31/12/2026",
-  "updatedAt": "2026-12-31T14:11:03.269Z",
-  "checkedAt": "2026-12-31T14:11:03.269Z",
+  "effectiveText": "17:00 31/12/2026",
+  "updatedAt": "2026-12-31T23:20:25.739Z",
+  "checkedAt": "2026-12-31T23:20:25.739Z",
   "products": [
     {
       "id": "e10_95v",
       "name": "Xăng E10 RON 95-V",
       "short": "E10 RON 95-V",
-      "zone1": 21200,
-      "zone2": 21620,
-      "prevZone1": 20930,
-      "change": 270
+      "zone1": 23090,
+      "zone2": 23550,
+      "prevZone1": 21200,
+      "change": 1890
     },
     {
       "id": "e10_95iii",
       "name": "Xăng E10 RON 95-III",
       "short": "E10 RON 95-III",
-      "zone1": 18900,
-      "zone2": 19270,
-      "prevZone1": 18630,
-      "change": 270
+      "zone1": 20790,
+      "zone2": 21200,
+      "prevZone1": 18900,
+      "change": 1890
     },
     {
       "id": "e5_92",
       "name": "Xăng E5 RON 92-II",
       "short": "E5 RON 92-II",
-      "zone1": 18140,
-      "zone2": 18500,
-      "prevZone1": 17900,
-      "change": 240
+      "zone1": 19950,
+      "zone2": 20340,
+      "prevZone1": 18140,
+      "change": 1810
     }
   ],
   "history": [
+    {
+      "date": "2026-12-31T23:20:25.739Z",
+      "prices": {
+        "e10_95v": 23090,
+        "e10_95iii": 20790,
+        "e5_92": 19950
+      }
+    },
     {
       "date": "2026-12-31T14:11:03.269Z",
       "prices": {
